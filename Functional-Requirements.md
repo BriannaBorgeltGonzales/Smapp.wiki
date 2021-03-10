@@ -19,3 +19,5 @@
 | 16 | A user should be able to share another users posts | High | Includes #18 |
 | 17 | A user should be able to comment on another users posts | Medium | Includes #18 |
 | 18 | A user should be able to interact with other users | Medium | None |
+| 19 | A user should be able to complain about the app | Medium | None |
+| 20 | A user should be able to report technical issues | Medium | Extends #19 |
